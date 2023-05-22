@@ -1,4 +1,10 @@
-요청받을 주소 : ( 적어주세요 )
+요청받을 주소 [get] : ( 적어주세요 )
+
+### Client -> Server
+```
+data = []
+```
+### Server -> Client
 ```
 notices = [
   {
@@ -12,5 +18,3 @@ notices = [
   ...
 ]
 ```
-
-jiwon- wiki test
