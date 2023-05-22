@@ -7,7 +7,7 @@ data = {
 }
 ```
 ### Server -> Client
-```
+```json
 {
 notices : [
   {
