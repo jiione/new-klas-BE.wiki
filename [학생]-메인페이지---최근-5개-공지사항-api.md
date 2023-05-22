@@ -2,11 +2,14 @@
 
 ### Client -> Server
 ```
-data = []
+data = {
+  userId:2018202048
+}
 ```
 ### Server -> Client
 ```
-notices = [
+{
+notices : [
   {
     title: '오늘 휴강',
     name: '소프트웨어공학',
@@ -17,4 +20,5 @@ notices = [
   },
   ...
 ]
+}
 ```
