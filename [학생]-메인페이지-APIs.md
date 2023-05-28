@@ -1,5 +1,5 @@
 # 🟩 수강학기 데이터 받기
-요청받을 주소 [get] : /main/notice
+요청받을 주소 [get] : /main/semesters?
 
 ### Client -> Server
 ```jsonc
@@ -16,12 +16,12 @@
 - - -
 
 # 🟩 최근 5개 공지사항 받기
-요청받을 주소 [get] : ( 적어주세요 )
+요청받을 주소 [get] : /main/notice?
 
 ### Client -> Server
 ```jsonc
 {
-  "userId" : 2018202048
+  "studentId" : 2018202048
 }
 ```
 ### Server -> Client
@@ -50,7 +50,7 @@
 ### Client -> Server
 ```jsonc
 {
-  "userId" : 2018202048
+  "studentId" : 2018202048
 }
 ```
 ### Server -> Client
