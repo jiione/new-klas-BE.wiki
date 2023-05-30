@@ -1,5 +1,5 @@
 # 🟩 성적 데이터 받기
-요청받을 주소 [get] : (적어주세요)
+요청받을 주소 [get] : /grade/info?studentId=2018202020
 
 ### Client -> Server
 ```jsonc
