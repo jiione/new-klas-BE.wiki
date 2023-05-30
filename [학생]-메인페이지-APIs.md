@@ -50,7 +50,8 @@
 ### Client -> Server
 ```jsonc
 {
-  "studentId" : 2018202048
+  "studentId" : 2018202048,
+  "semester" : "2023학년도 1학기"
 }
 ```
 ### Server -> Client
@@ -58,8 +59,12 @@
 {
   "classes" : [
     {
-      a:
-    }
+      day: 0, // 월 0, 화 1, 수 2, ... 
+      time: [0,1], // 0교시, 1교시
+      className: "소프트웨어공학",
+      professor: "이기훈",
+    },
+    // ...
   ];
 }
 ```
