@@ -34,7 +34,7 @@
 - - -
 
 # 🟩 과목 수강신청하기
-요청받을 주소 [get] : /main/notice?
+요청받을 주소 [get] : (적어주세요)
 
 ### Client -> Server
 ```jsonc
