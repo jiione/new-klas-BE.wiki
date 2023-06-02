@@ -1,10 +1,9 @@
 # 🟩 수강학기 및 수강과목 데이터 받기
-요청받을 주소 [get] : (적어주세요)
-
+요청받을 주소 [get] : http://localhost:8080/api/lecture/{studentId}
 ### Client -> Server
 ```jsonc
 {
-  "studentId" : 2018202048
+  ex : http://localhost:8080/api/lecture/2018202015
 }
 ```
 ### Server -> Client
@@ -28,13 +27,12 @@
 - - -
 
 # 🟩 해당 과목 공지사항 리스트 받기
-요청받을 주소 [get] : ( 적어주세요 )
+요청받을 주소 [get] : http://localhost:8080/api/notice/{studentId}/{classId}
 
 ### Client -> Server
 ```jsonc
 {
-  "userId" : 2018202048,
-  "classId" : 8458
+  위와 동일
 }
 ```
 ### Server -> Client
@@ -54,13 +52,12 @@
 - - -
 
 # 🟩 해당 과목 과제 리스트 받기
-요청받을 주소 [get] : ( 적어주세요 )
+요청받을 주소 [get] : http://localhost:8080/api/notice/{studentId}/{classId}
 
 ### Client -> Server
 ```jsonc
 {
-  "userId" : 2018202048,
-  "classId" : 8458
+
 }
 ```
 ### Server -> Client
