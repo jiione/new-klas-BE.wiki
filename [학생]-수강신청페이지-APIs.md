@@ -4,41 +4,7 @@
 ### Client -> Server
 ```jsonc
 {
-  search에 교수명 or 과목 검색하면 해당 과목 정보 조회 search에 아무것도 입력 안하면 모든 강의 정보 조
-}
-```
-### Server -> Client
-```jsonc
-{
-  "classes" : [
-  {
-    "classId": 8458,
-    "className": '소프트웨어공학',
-    "professor": '이기훈',
-    "when": [
-        { 
-            "day": 0, // 월 0 화 1 수 2 ...
-            "time": [0, 1] // 0교시 1교시
-        },
-        { 
-            "day": 0, 
-            "time": [0, 1] 
-        },
-        // ...
-    ],
-  },
-  // ...
-  ]
-}
-```
-- - -
-# 🟩 강의 데이터 받기
-요청받을 주소 [get] : (적어주세요)
-
-### Client -> Server
-```jsonc
-{
-  
+  search에 교수명 or 과목 검색하면 해당 과목 정보 조회 search에 아무것도 입력 안하면 모든 강의 정보 조회
 }
 ```
 ### Server -> Client
