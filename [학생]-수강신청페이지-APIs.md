@@ -15,6 +15,7 @@
     "classId": 8458,
     "className": '소프트웨어공학',
     "professor": '이기훈',
+    "credit": 3,
     "when": [
         { 
             "day": 0, // 월 0 화 1 수 2 ...
