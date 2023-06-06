@@ -112,3 +112,31 @@
 }
 ```
 - - -
+# 🟩 수강중인 학생 데이터 받기
+요청받을 주소 [get] :
+
+### Client -> Server
+```jsonc
+{
+  "classid" : 8348
+}
+```
+### Server -> Client
+```jsonc
+{
+  "students" = [
+  {
+    "studentId": 2018202048,
+    "studentName": "이민재",
+    "score": '' // 부여됐으면 값이 있고 아님 없음
+  },
+  {
+    "studentId": 2018202043,
+    "studentName": "이민재2",
+    "score": 'A+'
+  },
+  // ...
+];
+}
+```
+- - -
