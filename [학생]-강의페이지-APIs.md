@@ -75,3 +75,24 @@
 }
 ```
 - - -
+# 🟩 해당 과목 교수님 정보 받기
+요청받을 주소 [get] :
+
+### Client -> Server
+```jsonc
+{
+
+}
+```
+### Server -> Client
+```jsonc
+{
+  "professor" : 
+    {
+      "name": "이기훈",
+      "number": "010-1111-2222",
+      "email" : "sample@sample.com",
+    },
+}
+```
+- - -
