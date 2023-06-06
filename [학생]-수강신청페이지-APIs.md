@@ -121,7 +121,20 @@
 ```jsonc
 {
    아이디나 과목 번호 잘못 넘기면 400 error
-   시간 겹치기, 정원 초과, 이미 등록된 강의 요청해도 400error
+   22학점 초과,시간 겹치기, 정원 초과, 이미 등록된 강의 요청해도 400error
+
+}
+```
+- - -
+
+# 🟩  수강목록 삭제
+요청받을 주소 [delete] : http://localhost:8080/api/delete/subject/{sudentId}/{classId}?year=2023&semester=1
+
+
+### Server -> Client
+```jsonc
+{
+   아이디나 과목 번호 잘못 넘기면 400 error
 
 }
 ```
