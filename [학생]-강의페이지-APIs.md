@@ -81,7 +81,7 @@
 ### Client -> Server
 ```jsonc
 {
-
+  "classId" : 8458
 }
 ```
 ### Server -> Client
@@ -89,9 +89,7 @@
 {
   "professor" : 
     {
-      "name": "이기훈",
-      "number": "010-1111-2222",
-      "email" : "sample@sample.com",
+      "name": "이기훈"
     },
 }
 ```
