@@ -100,6 +100,7 @@
 ### Client -> Server
 ```jsonc
 {
+  "classid" : 8348,
   "title" : "hi",
   "content" : "안녕하세요"
 }
