@@ -140,3 +140,25 @@
 }
 ```
 - - -
+# 🟩 수강중인 학생 성적 부여
+요청받을 주소 [put] :
+
+### Client -> Server
+```jsonc
+{
+  "scores" : [
+    {
+      "studentId" : 2018202048,
+      "score" : "A+"
+    },
+    // ...
+  ]
+}
+```
+### Server -> Client
+```jsonc
+{
+  "result" : true
+}
+```
+- - -
