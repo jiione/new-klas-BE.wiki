@@ -11,7 +11,7 @@
 {
   "semesters" : [
     {
-      "semesterName" : "2023학년도 1학기",
+      "semester" : "2023학년도 1학기",
       "classes" : [
         {
           "className" : "운영체제",
