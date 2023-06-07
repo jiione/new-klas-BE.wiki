@@ -52,7 +52,7 @@
 - - -
 
 # 🟩 해당 과목 과제 리스트 받기
-요청받을 주소 [get] : http://localhost:8080/api/notice/{studentId}/{classId}
+요청받을 주소 [get] : http://localhost:8080/api/assignment/{studentId}/{classId}
 
 ### Client -> Server
 ```jsonc
