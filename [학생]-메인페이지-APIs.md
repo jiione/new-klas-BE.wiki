@@ -45,7 +45,7 @@
 - - -
 
 # 🟩 수강 시간표 데이터 받기
-요청받을 주소 [get] : ( 적어주세요 )
+요청받을 주소 [get] : /main/schedule?
 
 ### Client -> Server
 ```jsonc
