@@ -124,3 +124,20 @@
 }
 ```
 - - -
+
+# 🟩 해당 과목 자료실 조회
+요청받을 주소 [get] : http://localhost:8080/api/data/detail/{postId}
+
+### Server -> Client
+```jsonc
+{
+    "title": "과제1 ",
+    "content": "입니다",
+    "writer": "임강호",
+    "time": "2023-06-10",
+    "result": 1,
+    "link": "http://localhost:8080/file/download/10",
+    "fileName": "07_Design_and_Implementation.pptx"
+}
+```
+- - -
