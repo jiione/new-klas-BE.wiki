@@ -53,7 +53,7 @@
 ```
 - - -
 
-# 🟩 과목 수강신청하기
+# 🟩 장바구니 조회
 요청받을 주소 [get] : http://localhost:8080/api/basket/{studentId}
 
 ### Server -> Client
