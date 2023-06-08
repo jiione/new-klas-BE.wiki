@@ -35,3 +35,26 @@
    1 //courseId  
 }
 ```
+- - -
+
+# 🟩 수강 학생 조회
+요청받을 주소 [POST] : 
+### Client -> Server
+```jsonc
+{
+  "classId" : 12
+}
+```
+### Server -> Client
+```jsonc
+{
+   "students":[
+    { 
+      "studentName": "이민재",
+      "studentId" : 2018202048
+      "studentScore": ""
+    },
+  // ...
+  ]
+}
+```
