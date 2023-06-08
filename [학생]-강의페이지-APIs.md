@@ -94,3 +94,33 @@
 }
 ```
 - - -
+
+# 🟩 해당 과목 자료실 리스트 받기
+요청받을 주소 [get] : http://localhost:8080/api/data/{studentId}/{classId}
+
+### Server -> Client
+```jsonc
+{
+    "data": [
+        {
+            "title": "자료2 ",
+            "time": "2023-06-12",
+            "writer": "임강호",
+            "id": 7
+        },
+        {
+            "title": "자료3 ",
+            "time": "2023-06-11",
+            "writer": "임강호",
+            "id": 8
+        },
+        {
+            "title": "자료1 ",
+            "time": "2023-06-10",
+            "writer": "임강호",
+            "id": 6
+        }
+    ]
+}
+```
+- - -
