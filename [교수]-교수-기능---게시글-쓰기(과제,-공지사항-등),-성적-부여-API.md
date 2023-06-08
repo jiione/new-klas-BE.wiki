@@ -38,7 +38,7 @@
 - - -
 
 # 🟩 수강 학생 조회
-요청받을 주소 [POST] : 
+요청받을 주소 [GET] : /course/list
 ### Client -> Server
 ```jsonc
 {
