@@ -19,6 +19,38 @@
 ```
 - - -
 
+# 🟩 게시글 수정
+요청받을 주소 [DELETE] : /delete/post?
+### Client -> Server
+```jsonc
+{
+  "postId" :1
+}
+```
+- - -
+
+# 🟩 게시글 삭제
+요청받을 주소 [PATCH] : /update/post
+### Client -> Server
+```jsonc
+{
+  "postId" : 1,
+  "title" : "title",
+  "content" : "content",
+  "deadline" : "2020-12-12 12:12:12"
+
+}
+```
+### Server -> Client
+```jsonc
+{
+  1//post_id
+ }
+```
+
+
+---
+
 # 🟩 성적 부여
 요청받을 주소 [POST] : /give/grade
 ### Client -> Server
@@ -94,3 +126,7 @@
     ]
 }
 ```
+
+---
+
+
