@@ -19,7 +19,7 @@
 ```
 - - -
 
-# 🟩 게시글 수정
+# 🟩 게시글 삭제
 요청받을 주소 [DELETE] : /delete/post?
 ### Client -> Server
 ```jsonc
@@ -29,7 +29,7 @@
 ```
 - - -
 
-# 🟩 게시글 삭제
+# 🟩 게시글 수정
 요청받을 주소 [PATCH] : /update/post
 ### Client -> Server
 ```jsonc
